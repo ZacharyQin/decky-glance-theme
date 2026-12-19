@@ -32,29 +32,30 @@
   fill: rgb(255, 255, 255) !important;
 }
 
-._3F4YRi5x8CjExTV0rOdSL-._1l8jsSJRozEnzlhm5Q2m7U {
+/* Universal search with the light background active */
+._3F4YRi5x8CjExTV0rOdSL-._5Q30t2I8sJU- {
   background-color: rgba(255, 255, 255, 0.1) !important;
   border-radius: 12px !important;
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.9) !important;
 }
 
 ._2a1-sPpExCp24Q8dfImB0a.gpfocus,
-._17M8gvakqjyaw_cLo6ntdl.gpfocuswithin ._2a1-sPpExCp24Q8dfImB0a,
-._17M8gvakqjyaw_cLo6ntdl._1bmuJRkMBGcApfJwlj_k-F ._2a1-sPpExCp24Q8dfImB0a {
+.xoD0HmS4Uks-.gpfocuswithin ._2a1-sPpExCp24Q8dfImB0a,
+.xoD0HmS4Uks-.NmQANejKHEI- ._2a1-sPpExCp24Q8dfImB0a {
   color: rgb(255, 255, 255) !important;
   -webkit-text-fill-color: rgb(255, 255, 255) !important;
   caret-color: rgb(255, 255, 255) !important;
 }
 
 ._2a1-sPpExCp24Q8dfImB0a.gpfocus::placeholder,
-._17M8gvakqjyaw_cLo6ntdl._1bmuJRkMBGcApfJwlj_k-F ._2a1-sPpExCp24Q8dfImB0a::placeholder {
+.xoD0HmS4Uks-.NmQANejKHEI- ._2a1-sPpExCp24Q8dfImB0a::placeholder {
   color: rgba(255, 255, 255, 0.72) !important;
 }
 
-._17M8gvakqjyaw_cLo6ntdl.gpfocuswithin svg,
-._17M8gvakqjyaw_cLo6ntdl.gpfocuswithin path,
-._17M8gvakqjyaw_cLo6ntdl._1bmuJRkMBGcApfJwlj_k-F svg,
-._17M8gvakqjyaw_cLo6ntdl._1bmuJRkMBGcApfJwlj_k-F path {
+.xoD0HmS4Uks-.gpfocuswithin svg,
+.xoD0HmS4Uks-.gpfocuswithin path,
+.xoD0HmS4Uks-.NmQANejKHEI- svg,
+.xoD0HmS4Uks-.NmQANejKHEI- path {
   color: rgb(255, 255, 255) !important;
   fill: rgb(255, 255, 255) !important;
 }
@@ -75,7 +76,7 @@ input[type="search"]::-webkit-search-cancel-button {
   cursor: pointer !important;
 }
 
-._3rsrz7BYWjqGBhzcpn-Auo._2NQoFicPv3MZKwGD6pJj-f {
+._85W1mzCisHc-._2NQoFicPv3MZKwGD6pJj-f {
   background-color: rgba(0, 0, 0, 0.5) !important;
 }
 

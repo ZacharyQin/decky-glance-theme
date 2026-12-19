@@ -54,7 +54,7 @@ body:has(._3NtZhwiPYTa9_A6u6hp8en) ._1wPplsegQqCoe06wXPhzKT {
 }
 
 /* Settings page scroller. The blanket overflow:visible above cancels Steam's own. */
-.DialogContent._DialogLayout[class*="3mgb-3_d"][class*="Hk3POEOVOh0Dvp"] {
+.DialogContent._DialogLayout._4hESt2MY_PagedSettingsDialog_PageContent {
   overflow-x: hidden !important;
   overflow-y: auto !important;
 }
@@ -66,15 +66,10 @@ body:has(._3NtZhwiPYTa9_A6u6hp8en) ._1wPplsegQqCoe06wXPhzKT {
   background-color: transparent !important;
 }
 
-.DialogContent._DialogLayout[class*="3mgb-3_d"][class*="Hk3POEOVOh0Dvp"] [class*="eKmEXJCm"][class*="lgme24Fp_HWt"] {
-  border-radius: 12px !important;
-}
-
-.DialogContent._DialogLayout[class*="3mgb-3_d"][class*="Hk3POEOVOh0Dvp"] [class*="7EGqd8bd"][class*="iXJBd2fj5Hh8r"] {
-  border-radius: 12px !important;
-}
-
-.DialogContent.GenericConfirmDialog [class*="eKmEXJCm"][class*="lgme24Fp_HWt"] {
+/* Steam's gamepad Field is shared by settings and confirmation dialogs. */
+.DialogContent._DialogLayout._4hESt2MY_PagedSettingsDialog_PageContent .kwxrGJQL5-4-,
+.DialogContent._DialogLayout._4hESt2MY_PagedSettingsDialog_PageContent ._L9JpLJcP_RecordingModeOption,
+.DialogContent.GenericConfirmDialog .kwxrGJQL5-4- {
   border-radius: 12px !important;
 }
 
