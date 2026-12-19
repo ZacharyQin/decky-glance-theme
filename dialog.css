@@ -48,28 +48,28 @@
 }
 
 /* The square focus ring is a separate node, not the row border. Hide it in this dialog. */
-body:has(._3NtZhwiPYTa9_A6u6hp8en) ._1wPplsegQqCoe06wXPhzKT {
+body:has(:is(._2mOfhSpoKog-, [class~='_3NtZhwiPYTa9_A6u6hp8en'])) :is(.bXqaBMkoZYQ-, [class~='_1wPplsegQqCoe06wXPhzKT']) {
   outline: none !important;
   visibility: hidden !important;
 }
 
 /* Settings page scroller. The blanket overflow:visible above cancels Steam's own. */
-.DialogContent._DialogLayout._4hESt2MY_PagedSettingsDialog_PageContent {
+.DialogContent._DialogLayout:is(.XgL1zVKoM5U-, [class~='_3mgb-3_dHk3POEOVOh0Dvp']) {
   overflow-x: hidden !important;
   overflow-y: auto !important;
 }
 
-.DialogContent .DialogBody .SliderControlPanelGroup,
-.DialogContent .DialogBody .SliderControlPanelGroup.gpfocus,
-.DialogContent .DialogBody .SliderControlPanelGroup.gpfocuswithin {
+.DialogContent .DialogBody :is(.lOrYsgAQ7xY-, [class~='_198v6zB5mZ5FWG0wpQU_3m']),
+.DialogContent .DialogBody :is(.lOrYsgAQ7xY-, [class~='_198v6zB5mZ5FWG0wpQU_3m']).gpfocus,
+.DialogContent .DialogBody :is(.lOrYsgAQ7xY-, [class~='_198v6zB5mZ5FWG0wpQU_3m']).gpfocuswithin {
   border-radius: 2px !important;
   background-color: transparent !important;
 }
 
 /* Steam's gamepad Field is shared by settings and confirmation dialogs. */
-.DialogContent._DialogLayout._4hESt2MY_PagedSettingsDialog_PageContent .kwxrGJQL5-4-,
-.DialogContent._DialogLayout._4hESt2MY_PagedSettingsDialog_PageContent ._L9JpLJcP_RecordingModeOption,
-.DialogContent.GenericConfirmDialog .kwxrGJQL5-4- {
+.DialogContent._DialogLayout:is(.XgL1zVKoM5U-, [class~='_3mgb-3_dHk3POEOVOh0Dvp']) :is(.kwxrGJQL5-4-, [class~='eKmEXJCm_lgme24Fp_HWt']),
+.DialogContent._DialogLayout:is(.XgL1zVKoM5U-, [class~='_3mgb-3_dHk3POEOVOh0Dvp']) :is(.lTCTwzSuWec-, [class~='_7EGqd8bdiXJBd2fj5Hh8r']),
+.DialogContent.GenericConfirmDialog :is(.kwxrGJQL5-4-, [class~='eKmEXJCm_lgme24Fp_HWt']) {
   border-radius: 12px !important;
 }
 

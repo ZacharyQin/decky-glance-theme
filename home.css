@@ -9,53 +9,53 @@
   fill: rgb(255, 255, 255) !important;
 }
 
-._1fHBRg7vFnKszK6EiOdIEY [role="button"],
-._1fHBRg7vFnKszK6EiOdIEY [role="button"] path {
+:is(._1ZeidD2r-wo-, [class~='_1fHBRg7vFnKszK6EiOdIEY']) [role="button"],
+:is(._1ZeidD2r-wo-, [class~='_1fHBRg7vFnKszK6EiOdIEY']) [role="button"] path {
   color: rgb(255, 255, 255) !important;
   fill: rgb(255, 255, 255) !important;
   stroke: rgb(255, 255, 255) !important;
 }
 
-._2HnVd7wV6yVaTiXfrBe3gq.gpfocus,
-._2HnVd7wV6yVaTiXfrBe3gq.gpfocuswithin {
+:is(.b2KPbm3TAf0-, [class~='_2HnVd7wV6yVaTiXfrBe3gq']).gpfocus,
+:is(.b2KPbm3TAf0-, [class~='_2HnVd7wV6yVaTiXfrBe3gq']).gpfocuswithin {
   background-color: rgba(255, 255, 255, 0.1) !important;
   color: rgb(255, 255, 255) !important;
   border-radius: 12px !important;
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.9) !important;
 }
 
-._2HnVd7wV6yVaTiXfrBe3gq.gpfocus svg,
-._2HnVd7wV6yVaTiXfrBe3gq.gpfocuswithin svg,
-._2HnVd7wV6yVaTiXfrBe3gq.gpfocus path,
-._2HnVd7wV6yVaTiXfrBe3gq.gpfocuswithin path {
+:is(.b2KPbm3TAf0-, [class~='_2HnVd7wV6yVaTiXfrBe3gq']).gpfocus svg,
+:is(.b2KPbm3TAf0-, [class~='_2HnVd7wV6yVaTiXfrBe3gq']).gpfocuswithin svg,
+:is(.b2KPbm3TAf0-, [class~='_2HnVd7wV6yVaTiXfrBe3gq']).gpfocus path,
+:is(.b2KPbm3TAf0-, [class~='_2HnVd7wV6yVaTiXfrBe3gq']).gpfocuswithin path {
   color: rgb(255, 255, 255) !important;
   fill: rgb(255, 255, 255) !important;
 }
 
 /* Universal search with the light background active */
-._3F4YRi5x8CjExTV0rOdSL-._5Q30t2I8sJU- {
+:is(.KJ6oUP9jROg-, [class~='_3F4YRi5x8CjExTV0rOdSL-']):is(._5Q30t2I8sJU-, [class~='_1l8jsSJRozEnzlhm5Q2m7U']) {
   background-color: rgba(255, 255, 255, 0.1) !important;
   border-radius: 12px !important;
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.9) !important;
 }
 
-._2a1-sPpExCp24Q8dfImB0a.gpfocus,
-.xoD0HmS4Uks-.gpfocuswithin ._2a1-sPpExCp24Q8dfImB0a,
-.xoD0HmS4Uks-.NmQANejKHEI- ._2a1-sPpExCp24Q8dfImB0a {
+:is(.vGRvdhutMFg-, [class~='_2a1-sPpExCp24Q8dfImB0a']).gpfocus,
+:is(.xoD0HmS4Uks-, [class~='_17M8gvakqjyaw_cLo6ntdl']).gpfocuswithin :is(.vGRvdhutMFg-, [class~='_2a1-sPpExCp24Q8dfImB0a']),
+:is(.xoD0HmS4Uks-, [class~='_17M8gvakqjyaw_cLo6ntdl']):is(.NmQANejKHEI-, [class~='_1bmuJRkMBGcApfJwlj_k-F']) :is(.vGRvdhutMFg-, [class~='_2a1-sPpExCp24Q8dfImB0a']) {
   color: rgb(255, 255, 255) !important;
   -webkit-text-fill-color: rgb(255, 255, 255) !important;
   caret-color: rgb(255, 255, 255) !important;
 }
 
-._2a1-sPpExCp24Q8dfImB0a.gpfocus::placeholder,
-.xoD0HmS4Uks-.NmQANejKHEI- ._2a1-sPpExCp24Q8dfImB0a::placeholder {
+:is(.vGRvdhutMFg-, [class~='_2a1-sPpExCp24Q8dfImB0a']).gpfocus::placeholder,
+:is(.xoD0HmS4Uks-, [class~='_17M8gvakqjyaw_cLo6ntdl']):is(.NmQANejKHEI-, [class~='_1bmuJRkMBGcApfJwlj_k-F']) :is(.vGRvdhutMFg-, [class~='_2a1-sPpExCp24Q8dfImB0a'])::placeholder {
   color: rgba(255, 255, 255, 0.72) !important;
 }
 
-.xoD0HmS4Uks-.gpfocuswithin svg,
-.xoD0HmS4Uks-.gpfocuswithin path,
-.xoD0HmS4Uks-.NmQANejKHEI- svg,
-.xoD0HmS4Uks-.NmQANejKHEI- path {
+:is(.xoD0HmS4Uks-, [class~='_17M8gvakqjyaw_cLo6ntdl']).gpfocuswithin svg,
+:is(.xoD0HmS4Uks-, [class~='_17M8gvakqjyaw_cLo6ntdl']).gpfocuswithin path,
+:is(.xoD0HmS4Uks-, [class~='_17M8gvakqjyaw_cLo6ntdl']):is(.NmQANejKHEI-, [class~='_1bmuJRkMBGcApfJwlj_k-F']) svg,
+:is(.xoD0HmS4Uks-, [class~='_17M8gvakqjyaw_cLo6ntdl']):is(.NmQANejKHEI-, [class~='_1bmuJRkMBGcApfJwlj_k-F']) path {
   color: rgb(255, 255, 255) !important;
   fill: rgb(255, 255, 255) !important;
 }
@@ -76,7 +76,7 @@ input[type="search"]::-webkit-search-cancel-button {
   cursor: pointer !important;
 }
 
-._85W1mzCisHc-._2NQoFicPv3MZKwGD6pJj-f {
+:is(._85W1mzCisHc-, [class~='_3rsrz7BYWjqGBhzcpn-Auo']):is(.U-ZDWOhehX4-, [class~='_2NQoFicPv3MZKwGD6pJj-f']) {
   background-color: rgba(0, 0, 0, 0.5) !important;
 }
 

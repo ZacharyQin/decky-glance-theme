@@ -37,7 +37,7 @@
   animation: none !important;
 }
 
-#MainNavMenuContainer ._22Zq8BkS_ActiveDot {
+#MainNavMenuContainer :is(.I5FqiCatswM-, [class~='_1uLVHdiiCg78BRnhqLxUID']) {
   width: 3px !important;
   height: 32px !important;
   top: 8px !important;

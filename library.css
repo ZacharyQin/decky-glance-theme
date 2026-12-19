@@ -1,36 +1,36 @@
-#Main .WYgDg9NyCcMIVuMyZ_NBC {
+#Main :is(._8yMpZzQWXLQ-, [class~='WYgDg9NyCcMIVuMyZ_NBC']) {
   border-radius: 12px !important;
   overflow: hidden !important;
 }
 
 
-#Main .WYgDg9NyCcMIVuMyZ_NBC img {
+#Main :is(._8yMpZzQWXLQ-, [class~='WYgDg9NyCcMIVuMyZ_NBC']) img {
   border-radius: 12px !important;
 }
 
-#Main .WYgDg9NyCcMIVuMyZ_NBC.gpfocus {
+#Main :is(._8yMpZzQWXLQ-, [class~='WYgDg9NyCcMIVuMyZ_NBC']).gpfocus {
   outline: 1px solid rgba(255, 255, 255, 0.95) !important;
   outline-offset: 1px !important;
   background-color: transparent !important;
   box-shadow: 0 14px 40px -8px rgba(255, 255, 255, 0.28) !important;
 }
 
-#Main ._2hvQbTq62AjXQS4tZqVepi {
+#Main :is(.C0WA3QeWkDw-, [class~='_2hvQbTq62AjXQS4tZqVepi']) {
   color: rgb(184, 188, 191) !important;
   font-weight: 700 !important;
 }
 
 /* Collection tiles */
-#Main .wtOWS2NgsTY- {
+#Main :is(.wtOWS2NgsTY-, [class~='_3IWn-2rn7x98o5fDd0rAxb']) {
   border-radius: 12px !important;
   overflow: hidden !important;
 }
 
-#Main .wtOWS2NgsTY-.gpfocus {
+#Main :is(.wtOWS2NgsTY-, [class~='_3IWn-2rn7x98o5fDd0rAxb']).gpfocus {
   outline: none !important;
 }
 
-#Main ._1wPplsegQqCoe06wXPhzKT {
+#Main :is(.bXqaBMkoZYQ-, [class~='_1wPplsegQqCoe06wXPhzKT']) {
   border-radius: 12px !important;
   outline: 1px solid rgba(255, 255, 255, 0.95) !important;
   outline-offset: 1px !important;

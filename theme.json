@@ -1,7 +1,7 @@
 {
   "name": "Glance",
   "author": "ZacharyQin",
-  "version": "v1.0",
+  "version": "v1.1",
   "manifest_version": 8,
   "target": "System-Wide",
   "description": "Glance visual language for Steam Game Mode surfaces.",
